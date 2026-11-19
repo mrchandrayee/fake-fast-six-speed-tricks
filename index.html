@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070d1c"><title>Fake Fast — Six Speed Tricks</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+<header class="topbar"><div class="logo"><span class="pulse"></span> MOTION.UI <small>PERCEIVED PERFORMANCE LAB</small></div><span class="top-tag">FAKE FAST / 06</span></header>
+<section class="intro"><div class="eyebrow">FAKE FAST · 6 SPEED TRICKS</div><h1>Six tricks.<br><em>Feels instant.</em></h1><p>Perceived speed is part of the interface. Try each demo and see how the same wait can feel shorter when the UI responds first.</p></section>
+<section class="trick" id="instant">
+<div class="section-head"><div><div class="eyebrow">TRICK 01 — INSTANT LIKE</div><h2>Success <em>first.</em></h2></div><span>01 / 06</span></div>
+<div class="compare">
+<article class="demo-card"><div class="pill bad">WITHOUT OPTIMISTIC UI</div><div class="social-post"><div class="profile"><i></i><b>luma.vale</b><small>•••</small></div><div class="art"><div class="sun"></div><div class="skyline"><i></i><i></i><i></i><i></i></div></div><div class="post-actions"><button class="like slow-like" aria-label="Like post">♡</button><span>♡</span><span>➤</span></div><small class="likes" id="slowLikes">1,204 likes</small><div class="status"><span>SERVER</span><b id="slowStatus">Idle</b><strong id="slowMs">0 ms</strong></div></div><button class="demo-btn" id="slowLikeBtn">Try delayed like</button><p class="microcopy">The heart waits for the server.</p></article>
+<article class="demo-card highlighted"><div class="pill good">WITH OPTIMISTIC UI</div><div class="social-post"><div class="profile"><i></i><b>luma.vale</b><small>•••</small></div><div class="art"><div class="sun"></div><div class="skyline"><i></i><i></i><i></i><i></i></div></div><div class="post-actions"><button class="like instant-like" id="instantHeart" aria-label="Like post">♡</button><span>♡</span><span>➤</span><label>ON SCREEN AT 0 ms</label></div><small class="likes" id="fastLikes">1,204 likes</small><div class="status"><span>SERVER</span><b id="fastStatus">Idle</b><strong id="fastMs">0 ms</strong></div></div><button class="demo-btn primary" id="fastLikeBtn">Try instant like</button><p class="microcopy">Show success first, then sync.</p></article>
+</div>
+<div class="rule"><b>RULE</b> Show the result before the server replies.</div>
+</section>
+
+<section class="trick" id="skeleton">
+<div class="section-head"><div><div class="eyebrow">TRICK 02 — SKELETON SCREEN</div><h2>Grey boxes <em>first.</em></h2></div><span>02 / 06</span></div>
+<div class="compare">
+<article class="demo-card"><div class="pill bad">WITHOUT</div><div class="feed plain-feed"><div class="feed-title">Feed <small>0.7 s</small></div><div class="blank-card"></div><div class="blank-card"></div><div class="blank-card"></div></div><button class="demo-btn" id="plainFeedBtn">Load blank feed</button><p class="microcopy">The screen looks empty while waiting.</p></article>
+<article class="demo-card highlighted"><div class="pill good">WITH SKELETON SCREEN</div><div class="feed skeleton-feed"><div class="feed-title">Feed <small>1.5 s</small></div><div class="skeleton-row"><i></i><div><b></b><b></b></div></div><div class="skeleton-post"></div><div class="skeleton-row"><i></i><div><b></b><b></b></div></div><div class="skeleton-post short"></div></div><button class="demo-btn primary" id="skeletonBtn">Load skeleton feed</button><p class="microcopy">You see the layout, so the wait feels shorter.</p></article>
+</div><div class="rule"><b>RULE</b> Show the layout before the data arrives.</div>
+</section>
+
+<section class="trick" id="blur">
+<div class="section-head"><div><div class="eyebrow">TRICK 03 — BLURRY PREVIEW</div><h2>Blurry <em>on purpose.</em></h2></div><span>03 / 06</span></div>
+<div class="compare">
+<article class="demo-card"><div class="pill bad">WITHOUT PROGRESSIVE LOADING</div><div class="photo-frame empty-photo"><div class="empty-sky"></div><span>IMAGE NOT READY</span></div><div class="file-meta"><b>Lisbon at night</b><small>Waiting for full image…</small><strong>0 KB / 240 KB</strong></div><button class="demo-btn" id="plainImageBtn">Load full image</button><p class="microcopy">Nothing appears until the file is ready.</p></article>
+<article class="demo-card highlighted"><div class="pill good">WITH PROGRESSIVE LOADING</div><div class="photo-frame preview-photo" id="previewPhoto"><div class="empty-sky"></div><span class="preview-label">1 KB PREVIEW</span><span class="photo-stamp">240 KB PHOTO</span></div><div class="file-meta"><b>Lisbon at night</b><small id="imageState">Preview ready · loading full image</small><strong id="imageBytes">1 KB / 240 KB</strong></div><button class="demo-btn primary" id="progressiveBtn">Load progressive image</button><p class="microcopy">Something is there right away.</p></article>
+</div><div class="rule"><b>RULE</b> Show a tiny preview while the full image loads.</div>
+</section>
+
+<section class="trick" id="progress">
+<div class="section-head"><div><div class="eyebrow">TRICK 04 — CHEATING BAR</div><h2>A bar <em>that cheats.</em></h2></div><span>04 / 06</span></div>
+<div class="compare">
+<article class="demo-card"><div class="pill bad">WITHOUT</div><div class="update-box"><div class="update-icon">⬡</div><b>Installing update</b><small>Version 4.2.0 · 68 MB</small><strong id="linearPercent">2%</strong><div class="progress-track"><i id="linearBar"></i></div><small>PROGRESS</small><div class="chart"><i></i></div><div class="chart-label"><span>0 s</span><span>4 s</span></div></div><button class="demo-btn" id="linearBtn">Run linear progress</button></article>
+<article class="demo-card highlighted"><div class="pill good">WITH PERCEIVED PROGRESS</div><div class="update-box"><div class="update-icon success">✓</div><b>Update installed</b><small>Version 4.2.0 · 68 MB</small><strong id="easedPercent" class="blue">2%</strong><div class="progress-track"><i id="easedBar"></i></div><small>PROGRESS</small><div class="chart curve-chart"><i></i><b>SLOW START</b><b>FAST FINISH</b><b>STEADY</b></div><div class="chart-label"><span>0 s</span><span>4 s</span></div></div><button class="demo-btn primary" id="easedBtn">Run perceived progress</button><p class="microcopy">We remember how a wait ends.</p></article>
+</div><div class="rule"><b>RULE</b> Make progress feel responsive — never fake a completion state.</div>
+</section>
+
+<section class="trick" id="upload">
+<div class="section-head"><div><div class="eyebrow">TRICK 05 — EARLY UPLOAD</div><h2>Done <em>before you ask.</em></h2></div><span>05 / 06</span></div>
+<div class="compare">
+<article class="demo-card"><div class="pill bad">WITHOUT EARLY UPLOAD</div><div class="composer"><div class="compose-head">‹ <b>New post</b><span>Share</span></div><div class="compose-image"><div class="mini-art"></div><b>Sunset run by the river</b></div><div class="compose-option">Tag people <span>›</span></div><div class="compose-option">Add location <span>›</span></div><div class="compose-option">Add music <span>›</span></div><div class="keyboard"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="upload-state" id="lateUploadState">Not uploaded yet</div></div><button class="demo-btn" id="lateUploadBtn">Start upload on Share</button></article>
+<article class="demo-card highlighted"><div class="pill good">WITH EARLY UPLOAD</div><div class="composer"><div class="compose-head">‹ <b>New post</b><span>Share</span></div><div class="compose-image"><div class="mini-art"></div><b>Sunset run by the river</b><label>UPLOADING WHILE YOU TYPE</label></div><div class="compose-option">Tag people <span>›</span></div><div class="compose-option">Add location <span>›</span></div><div class="compose-option">Add music <span>›</span></div><div class="keyboard"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="upload-state ready" id="earlyUploadState">0s · ready before Share</div></div><button class="demo-btn primary" id="earlyUploadBtn">Start typing / upload early</button></article>
+</div><div class="rule"><b>RULE</b> Start safe background work while the user is composing.</div>
+</section>
+
+<section class="trick" id="search">
+<div class="section-head"><div><div class="eyebrow">TRICK 06 — BUSY SEARCH</div><h2>Show <em>the work.</em></h2></div><span>06 / 06</span></div>
+<div class="compare">
+<article class="demo-card"><div class="pill bad">WITHOUT</div><div class="search-panel"><div class="query">LIS ↔ JFK <small>Fri · 14 May · Economy</small></div><div class="spinner"></div><p class="search-wait">Searching…</p><div class="skeleton-result"></div><div class="skeleton-result"></div><div class="skeleton-result"></div></div><button class="demo-btn" id="spinnerSearchBtn">Search with spinner</button></article>
+<article class="demo-card highlighted"><div class="pill good">WITH BUSY SEARCH</div><div class="search-panel"><div class="query">LIS ↔ JFK <small>Fri · 14 May · Economy</small></div><div class="search-count"><strong id="siteCount">412</strong><span>sites</span><b>✓</b></div><div class="search-line"><i></i></div><div class="result-card"><small>BEST PRICE</small><strong>$389</strong><span>7h 20m · nonstop</span><button>Select</button></div><div class="skeleton-result"></div><div class="skeleton-result"></div><div class="search-progress">THE WORK, ON SCREEN</div></div><button class="demo-btn primary" id="busySearchBtn">Show busy search</button><p class="microcopy">Seeing the work makes the wait feel worth it.</p></article>
+</div><div class="rule"><b>RULE</b> Show useful progress and partial results, not just a spinner.</div>
+</section>
+
+<section class="recap"><div class="eyebrow">FAKE FAST · 6 SPEED TRICKS</div><h2>Six tricks.<br><em>Feels instant.</em></h2><ol><li><b>01</b><span>Instant like</span><small>optimistic UI · 0ms feedback</small></li><li><b>02</b><span>Skeleton screen</span><small>show the layout first</small></li><li><b>03</b><span>Blurry preview</span><small>1 KB preview → 240 KB photo</small></li><li><b>04</b><span>Cheating bar</span><small>perceived progress · 4 seconds</small></li><li><b>05</b><span>Early upload</span><small>upload while you type</small></li><li><b>06</b><span>Busy search</span><small>412 sites · show the work</small></li></ol></section>
+<footer><span>FAKE FAST / PERCEIVED PERFORMANCE STUDY</span><span>HTML · CSS · JAVASCRIPT</span></footer>
+</main><script src="app.js"></script>
+</body></html>
